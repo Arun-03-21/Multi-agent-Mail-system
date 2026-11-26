@@ -1,0 +1,5 @@
+Crytonix AI Workshop - Program Details
+- Cohort Dates: December 5-6, 2026 (10:00 AM - 4:00 PM IST)
+- Standard Fee: $99 per participant
+- Group Discount: 20% off for teams of 5 or more ($79.20 per participant)
+- Modules: System Prompts, Guardrails, ReAct Agents, Multi-Agent Harness

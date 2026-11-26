@@ -1,0 +1,8 @@
+Name: Arunachalam S.
+Role: Full Stack developer
+Experience:
+- Built multi-agent LLM orchestration workflows in Python using ReAct and tool calling.
+- Developed REST APIs with FastAPI, Pydantic validation, and PostgreSQL.
+- Implemented input/output guardrails to prevent prompt injection and hallucinations.
+Skills: Python, OpenAI SDK, NVIDIA NIM, LangGraph, FastAPI, Docker, Git
+Availability: Available for interviews Monday to Friday, 10:00 AM - 5:00 PM IST.
